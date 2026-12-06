@@ -577,7 +577,6 @@ export default function Home() {
       <section id="services" className="py-20 bg-paper-dim">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{"// What We Do"}</p>
             <h2 className="font-display uppercase text-3xl sm:text-4xl font-semibold text-brand-deep tracking-tight">
               Fumigation & Treatment Services
             </h2>
