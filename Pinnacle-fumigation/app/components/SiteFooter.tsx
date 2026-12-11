@@ -1,5 +1,8 @@
 import Link from "next/link";
 import { PROVINCES } from "../lib/areas";
+import { SOCIAL_LINKS } from "../site-config";
+import SocialIcon from "./SocialIcon";
+import { SERVICE_PAGE_LINKS } from "../lib/pest-services";
 
 export default function SiteFooter() {
   return (
@@ -16,19 +19,29 @@ export default function SiteFooter() {
               Certified, reviewed, and committed to 100% customer
               satisfaction.
             </p>
+            <div className="flex gap-3 mt-6">
+              {SOCIAL_LINKS.map((social) => (
+                <a
+                  key={social.platform}
+                  href={social.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Pinnacle Fumigation on ${social.label}`}
+                  className="w-10 h-10 border border-paper/20 text-paper/70 flex items-center justify-center hover:border-hazard hover:text-hazard transition-colors"
+                >
+                  <SocialIcon platform={social.platform} />
+                </a>
+              ))}
+            </div>
           </div>
 
           <div>
             <h4 className="font-mono text-paper text-xs mb-4 uppercase tracking-[0.15em]">Services</h4>
             <ul className="flex flex-col gap-2">
               {[
-                { label: "Fog Fumigation", href: "/fog-fumigation" },
+                ...SERVICE_PAGE_LINKS,
                 { label: "Residential Fumigation", href: "/#services" },
                 { label: "Commercial Fumigation", href: "/#services" },
-                { label: "Office Fumigation", href: "/#services" },
-                { label: "Hotel & Lodge", href: "/#services" },
-                { label: "Termite Treatment", href: "/#services" },
-                { label: "Bed Bug Treatment", href: "/#services" },
               ].map((s) => (
                 <li key={s.label}>
                   <Link href={s.href} className="text-paper/50 hover:text-hazard text-sm transition-colors">
@@ -47,7 +60,7 @@ export default function SiteFooter() {
                 { label: "Blog", href: "/blog" },
                 { label: "FAQ", href: "/#faq" },
                 { label: "Reviews", href: "/#reviews" },
-                { label: "Contact Us", href: "/#contact" },
+                { label: "Contact Us", href: "/contact" },
                 { label: "Privacy Policy", href: "/privacy-policy" },
               ].map((l) => (
                 <li key={l.label}>

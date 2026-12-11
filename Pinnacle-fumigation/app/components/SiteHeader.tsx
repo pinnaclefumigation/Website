@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function SiteHeader() {

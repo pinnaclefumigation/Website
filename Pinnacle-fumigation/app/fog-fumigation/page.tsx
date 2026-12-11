@@ -6,6 +6,7 @@ import WhatsAppButton from "../components/WhatsAppButton";
 import Faq from "../components/Faq";
 import QuoteForm from "../components/QuoteForm";
 import { REVIEWS } from "../content";
+import FeaturedAreas from "../components/FeaturedAreas";
 import { SITE_URL } from "../site-config";
 
 const PAGE_PATH = "/fog-fumigation";
@@ -405,6 +406,11 @@ export default function FogFumigationPage() {
           </div>
         </div>
       </section>
+
+      <FeaturedAreas
+        heading="Fog Fumigation Near You"
+        intro="We offer fogging treatments across Gauteng, KwaZulu-Natal and the Western Cape. Find your area below."
+      />
 
       {/* ── FAQ ── */}
       <section className="py-20 bg-paper-dim">

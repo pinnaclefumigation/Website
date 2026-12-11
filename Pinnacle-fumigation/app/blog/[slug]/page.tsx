@@ -9,6 +9,17 @@ import QuoteForm from "../../components/QuoteForm";
 import { BLOG_POSTS, getPostBySlug, getRelatedPosts } from "../../lib/blog";
 import { SITE_URL } from "../../site-config";
 
+// Points each blog post at the service page for the same pest.
+const BLOG_SERVICE_LINKS: Record<string, { label: string; href: string }> = {
+  "bed-bugs": { label: "Our Bed Bug Treatment", href: "/bed-bug-treatment" },
+  "how-to-get-rid-of-cockroaches": { label: "Our Cockroach Control", href: "/cockroach-control" },
+  "cockroach-species": { label: "Our Cockroach Control", href: "/cockroach-control" },
+  "how-to-get-rid-of-rodents": { label: "Our Rodent & Rat Control", href: "/rodent-control" },
+  "signs-of-termites": { label: "Our Termite Treatment", href: "/termite-and-pest-control" },
+  "how-to-get-rid-of-ants": { label: "Our Ant & Pest Control", href: "/termite-and-pest-control" },
+  "how-to-get-rid-of-flies": { label: "Our Fog Fumigation Service", href: "/fog-fumigation" },
+};
+
 export async function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }));
 }
@@ -204,6 +215,21 @@ export default async function BlogPostPage({
               ))}
             </div>
           </div>
+
+          {BLOG_SERVICE_LINKS[post.slug] && (
+            <div className="mt-12 bg-brand-deep p-8">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard mb-3">{"// Need a Professional?"}</p>
+              <p className="text-paper/80 leading-relaxed mb-5">
+                If DIY methods aren&apos;t working, our certified technicians can treat the problem at the source.
+              </p>
+              <Link
+                href={BLOG_SERVICE_LINKS[post.slug].href}
+                className="inline-flex items-center gap-2 bg-hazard text-brand-deep font-semibold text-sm px-6 py-3 rounded-sm hover:bg-paper transition-colors uppercase tracking-wide"
+              >
+                {BLOG_SERVICE_LINKS[post.slug].label} →
+              </Link>
+            </div>
+          )}
 
           <div className="mt-12 pt-10 border-t border-ink/10">
             <Link

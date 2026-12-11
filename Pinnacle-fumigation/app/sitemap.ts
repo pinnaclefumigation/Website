@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "./site-config";
 import { ALL_SUBURBS } from "./lib/areas";
 import { BLOG_POSTS } from "./lib/blog";
+import { PEST_SERVICES } from "./lib/pest-services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
@@ -13,6 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    ...PEST_SERVICES.map((service) => ({
+      url: `${SITE_URL}/${service.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
     {
       url: `${SITE_URL}/fog-fumigation`,
       lastModified,
@@ -43,6 +50,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${SITE_URL}/contact`,
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.7,
+    },
     {
       url: `${SITE_URL}/privacy-policy`,
       lastModified,

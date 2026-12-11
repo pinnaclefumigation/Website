@@ -4,13 +4,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { FAQS, REVIEWS, SERVICE_AREAS } from "./content";
-import { SITE_URL } from "./site-config";
+import { SITE_URL, SOCIAL_LINKS } from "./site-config";
+import SocialIcon from "./components/SocialIcon";
+import { SERVICE_PAGE_LINKS } from "./lib/pest-services";
 
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const PESTS = [
@@ -247,6 +250,7 @@ const STRUCTURED_DATA = {
       url: SITE_URL,
       telephone: "+27677595706",
       email: "pinnaclefumigation@gmail.com",
+      sameAs: SOCIAL_LINKS.map((s) => s.href),
       description:
         "Professional fumigation and pest control services for residential, commercial, and industrial properties. Cockroaches, termites, bed bugs, rodents and more — certified technicians, 24/7 support, satisfaction guaranteed.",
       areaServed: [
@@ -603,13 +607,16 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <div className="mt-10 text-center">
-            <Link
-              href="/fog-fumigation"
-              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wide text-hazard-deep underline underline-offset-4 hover:text-brand-deep transition-colors"
-            >
-              Learn about our fog fumigation (ULV fogging) service →
-            </Link>
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            {SERVICE_PAGE_LINKS.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="font-mono text-xs uppercase tracking-wide text-brand-deep border border-ink/15 bg-paper px-4 py-2.5 hover:border-hazard-deep hover:bg-hazard/10 transition-colors"
+              >
+                {link.label} →
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -1096,28 +1103,34 @@ export default function Home() {
                 across Gauteng. Certified, reviewed, and committed to 100%
                 customer satisfaction.
               </p>
+              <div className="flex gap-3 mt-6">
+                {SOCIAL_LINKS.map((social) => (
+                  <a
+                    key={social.platform}
+                    href={social.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Pinnacle Fumigation on ${social.label}`}
+                    className="w-10 h-10 border border-paper/20 text-paper/70 flex items-center justify-center hover:border-hazard hover:text-hazard transition-colors"
+                  >
+                    <SocialIcon platform={social.platform} />
+                  </a>
+                ))}
+              </div>
             </div>
 
             <div>
               <h4 className="font-mono text-paper text-xs mb-4 uppercase tracking-[0.15em]">Services</h4>
               <ul className="flex flex-col gap-2">
-                <li>
-                  <Link href="/fog-fumigation" className="text-paper/50 hover:text-hazard text-sm transition-colors">
-                    Fog Fumigation
-                  </Link>
-                </li>
                 {[
-                  "Residential Fumigation",
-                  "Commercial Fumigation",
-                  "Office Fumigation",
-                  "Hotel & Lodge",
-                  "Termite Treatment",
-                  "Bed Bug Treatment",
+                  ...SERVICE_PAGE_LINKS,
+                  { label: "Residential Fumigation", href: "/#services" },
+                  { label: "Commercial Fumigation", href: "/#services" },
                 ].map((s) => (
-                  <li key={s}>
-                    <a href="#services" className="text-paper/50 hover:text-hazard text-sm transition-colors">
-                      {s}
-                    </a>
+                  <li key={s.label}>
+                    <Link href={s.href} className="text-paper/50 hover:text-hazard text-sm transition-colors">
+                      {s.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -1133,7 +1146,7 @@ export default function Home() {
                   { label: "Blog", href: "/blog" },
                   { label: "FAQ", href: "#faq" },
                   { label: "Reviews", href: "#reviews" },
-                  { label: "Contact Us", href: "#contact" },
+                  { label: "Contact Us", href: "/contact" },
                   { label: "Privacy Policy", href: "/privacy-policy" },
                 ].map((l) => (
                   <li key={l.label}>
