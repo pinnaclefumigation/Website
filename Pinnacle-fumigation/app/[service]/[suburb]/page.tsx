@@ -7,7 +7,6 @@ import SiteFooter from "../../components/SiteFooter";
 import WhatsAppButton from "../../components/WhatsAppButton";
 import Faq from "../../components/Faq";
 import QuoteForm from "../../components/QuoteForm";
-import TrustBanner from "../../components/TrustBanner";
 import {
   ALL_SUBURBS,
   PROVINCE_NOTES,
@@ -232,8 +231,6 @@ export default async function SuburbPage({
           </div>
         </div>
       </section>
-
-      <TrustBanner />
 
       {/* ── LOCAL PEST PRESSURE ── */}
       <section className="py-20 bg-paper">

@@ -2,10 +2,13 @@ import Link from "next/link";
 import { PROVINCES } from "../lib/areas";
 import { SOCIAL_LINKS } from "../site-config";
 import SocialIcon from "./SocialIcon";
+import TrustBanner from "./TrustBanner";
 import { SERVICE_PAGE_LINKS } from "../lib/pest-services";
 
 export default function SiteFooter() {
   return (
+    <>
+    <TrustBanner />
     <footer className="bg-ink py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
@@ -106,5 +109,6 @@ export default function SiteFooter() {
         </div>
       </div>
     </footer>
+    </>
   );
 }

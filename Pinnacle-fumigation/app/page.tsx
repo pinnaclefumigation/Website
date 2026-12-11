@@ -568,8 +568,6 @@ export default function Home() {
 
       <div className="hazard-stripes h-2 w-full" role="presentation" />
 
-      <TrustBanner />
-
       {/* ── HOW IT WORKS ── */}
       <section className="py-20 bg-paper">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1112,6 +1110,8 @@ export default function Home() {
       </section>
 
       {/* ── FOOTER ── */}
+      <TrustBanner />
+
       <footer className="bg-ink py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">

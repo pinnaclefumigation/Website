@@ -6,7 +6,6 @@ import SiteFooter from "./SiteFooter";
 import WhatsAppButton from "./WhatsAppButton";
 import Faq from "./Faq";
 import QuoteForm from "./QuoteForm";
-import TrustBanner from "./TrustBanner";
 import FeaturedAreas from "./FeaturedAreas";
 import { REVIEWS } from "../content";
 import { SITE_URL, SOCIAL_LINKS } from "../site-config";
@@ -151,8 +150,6 @@ export default function PestServicePage({ service }: { service: PestService }) {
           )}
         </div>
       </section>
-
-      <TrustBanner />
 
       {/* ── SIGNS ── */}
       <section className="py-20 bg-paper">

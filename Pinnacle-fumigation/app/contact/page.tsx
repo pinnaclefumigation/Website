@@ -5,7 +5,6 @@ import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import WhatsAppButton from "../components/WhatsAppButton";
 import QuoteForm from "../components/QuoteForm";
-import TrustBanner from "../components/TrustBanner";
 import SocialIcon from "../components/SocialIcon";
 import { PROVINCES } from "../lib/areas";
 import { SITE_URL, SOCIAL_LINKS } from "../site-config";
@@ -126,8 +125,6 @@ export default function ContactPage() {
           </p>
         </div>
       </section>
-
-      <TrustBanner />
 
       {/* ── CONTACT METHODS ── */}
       <section className="py-16 bg-paper">

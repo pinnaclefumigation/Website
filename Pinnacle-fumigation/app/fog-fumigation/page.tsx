@@ -5,7 +5,6 @@ import SiteFooter from "../components/SiteFooter";
 import WhatsAppButton from "../components/WhatsAppButton";
 import Faq from "../components/Faq";
 import QuoteForm from "../components/QuoteForm";
-import TrustBanner from "../components/TrustBanner";
 import { REVIEWS } from "../content";
 import FeaturedAreas from "../components/FeaturedAreas";
 import { SITE_URL } from "../site-config";
@@ -265,8 +264,6 @@ export default function FogFumigationPage() {
           </div>
         </div>
       </section>
-
-      <TrustBanner />
 
       {/* ── WHAT IS FOGGING ── */}
       <section className="py-20 bg-paper">
