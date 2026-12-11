@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceNavMobile, ServiceNavStrip } from "./ServiceNav";
 import { useState } from "react";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
@@ -79,8 +79,11 @@ export default function SiteHeader() {
         </div>
       </div>
 
+      <ServiceNavStrip />
+
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-brand-deep px-4 pb-6 pt-2">
+        <div className="lg:hidden bg-brand-deep px-4 pb-6 pt-2 max-h-[calc(100vh-7rem)] overflow-y-auto">
+          <ServiceNavMobile onNavigate={() => setMobileMenuOpen(false)} />
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}

@@ -111,7 +111,7 @@ export default function ContactPage() {
       <SiteHeader />
 
       {/* ── HERO ── */}
-      <section className="relative bg-brand-deep pt-28 pb-16 overflow-hidden">
+      <section className="relative bg-brand-deep pt-28 lg:pt-[9.75rem] pb-16 overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard mb-4">{"// Get In Touch"}</p>

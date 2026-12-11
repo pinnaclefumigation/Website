@@ -159,7 +159,7 @@ export default async function SuburbPage({
       <SiteHeader />
 
       {/* ── HERO ── */}
-      <section className="relative bg-brand-deep pt-28 pb-16 overflow-hidden">
+      <section className="relative bg-brand-deep pt-28 lg:pt-[9.75rem] pb-16 overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
         <div className="absolute inset-0 bg-gradient-to-br from-brand/40 via-transparent to-transparent" />
 

@@ -94,7 +94,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
       <SiteHeader />
 
       {/* ── HERO ── */}
-      <section className="relative bg-brand-deep pt-28 pb-16 overflow-hidden">
+      <section className="relative bg-brand-deep pt-28 lg:pt-[9.75rem] pb-16 overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
         <div className={`relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16 grid gap-12 items-center ${service.heroImage ? "lg:grid-cols-[1.4fr_1fr]" : ""}`}>
           <div>

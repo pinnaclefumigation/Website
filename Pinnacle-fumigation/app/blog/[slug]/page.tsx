@@ -114,7 +114,7 @@ export default async function BlogPostPage({
       <SiteHeader />
 
       {/* ── HERO ── */}
-      <section className="relative bg-brand-deep pt-28 pb-14 overflow-hidden">
+      <section className="relative bg-brand-deep pt-28 lg:pt-[9.75rem] pb-14 overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
           <nav aria-label="Breadcrumb" className="mb-6">

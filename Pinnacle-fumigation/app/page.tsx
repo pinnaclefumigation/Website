@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceNavMobile, ServiceNavStrip } from "./components/ServiceNav";
 import { useState, type FormEvent } from "react";
 import { FAQS, REVIEWS, SERVICE_AREAS } from "./content";
 import { SITE_URL, SOCIAL_LINKS } from "./site-config";
@@ -11,7 +12,6 @@ import { SERVICE_PAGE_LINKS } from "./lib/pest-services";
 
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
-  { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
@@ -428,8 +428,11 @@ export default function Home() {
           </div>
         </div>
 
+        <ServiceNavStrip />
+
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-brand-deep px-4 pb-6 pt-2">
+          <div className="lg:hidden bg-brand-deep px-4 pb-6 pt-2 max-h-[calc(100vh-7rem)] overflow-y-auto">
+            <ServiceNavMobile onNavigate={() => setMobileMenuOpen(false)} />
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
@@ -452,7 +455,7 @@ export default function Home() {
       </header>
 
       {/* ── HERO ── */}
-      <section id="home" className="relative bg-brand-deep min-h-screen flex items-center pt-28 overflow-hidden">
+      <section id="home" className="relative bg-brand-deep min-h-screen flex items-center pt-28 lg:pt-[9.75rem] overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
         <div className="absolute inset-0 bg-gradient-to-br from-brand/40 via-transparent to-transparent" />
 
