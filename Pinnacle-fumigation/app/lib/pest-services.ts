@@ -860,6 +860,7 @@ export const PEST_SERVICES: PestService[] = [
       "Factories",
       "Offices",
       "Buses & Taxis",
+      "Cars & Fleets",
       "Schools & Crèches",
       "Clinics & Care Homes",
       "Gyms",
@@ -871,54 +872,65 @@ export const PEST_SERVICES: PestService[] = [
     typesHeading: "Spaces We Sanitise",
     typesIntro:
       "Every space is different. We adapt the method and products to the size of the area and how it's used.",
+    // Card photos are free-licence stock (Unsplash licence; no attribution required):
+    // warehouse hnMqVv0EkRc, office -9gPKrsbGmc, bus XDNFaJ2Azls, car MGpK46hHkas,
+    // classroom PDRFeeDniCk, clinic TpNA_02AzXY, gym fqMu99l8sqo, home RRet2T_Ct90
     types: [
       {
         name: "Warehouses & Factories",
         latin: "Large-area fogging",
         description:
           "Fogging treats racking, loading bays, floors and ceilings across large spaces quickly, with minimal disruption to operations.",
+        image: "/sanitising/warehouse.jpg",
       },
       {
         name: "Offices",
         latin: "Fogging & high-touch surfaces",
         description:
           "Desks, keyboards, phones, boardrooms, kitchens and bathrooms — done after hours or over weekends so work isn't interrupted.",
+        image: "/sanitising/office.jpg",
       },
       {
-        name: "Buses, Taxis & Fleets",
-        latin: "Vehicle sanitising",
+        name: "Buses & Taxis",
+        latin: "Passenger vehicles",
         description:
-          "Seats, rails, handles, windows and floors in buses, minibus taxis, shuttles and company vehicles, sanitised between shifts.",
+          "Seats, rails, handles, windows and floors in buses, minibus taxis and shuttles, sanitised between shifts or at your depot.",
+        image: "/sanitising/bus.jpg",
+      },
+      {
+        name: "Cars & Company Vehicles",
+        latin: "Vehicle interiors",
+        description:
+          "Steering wheels, door handles, seats, dashboards and air vents in private cars, rentals and company fleets.",
+        image: "/sanitising/car.jpg",
       },
       {
         name: "Schools & Crèches",
         latin: "Classrooms & shared areas",
         description:
           "Classrooms, toilets, dining halls and play areas sanitised during holidays, weekends or after an outbreak.",
+        image: "/sanitising/classroom.jpg",
       },
       {
         name: "Clinics & Care Homes",
         latin: "Health-care settings",
         description:
           "Waiting rooms, consulting rooms and resident areas where vulnerable people need extra protection.",
+        image: "/sanitising/clinic.jpg",
       },
       {
         name: "Gyms & Sports Facilities",
         latin: "Equipment & change rooms",
         description:
           "Equipment, mats, change rooms and showers where sweat and shared surfaces spread germs quickly.",
-      },
-      {
-        name: "Restaurants & Kitchens",
-        latin: "Food-safe areas",
-        description:
-          "Prep areas, storerooms, dining spaces and bathrooms, timed around your trading hours.",
+        image: "/sanitising/gym.jpg",
       },
       {
         name: "Homes",
         latin: "Whole-home sanitising",
         description:
           "After illness in the household, before a new baby arrives, or before moving into a new home.",
+        image: "/sanitising/home.jpg",
       },
     ],
     processHeading: "How Our Sanitising Service Works",
