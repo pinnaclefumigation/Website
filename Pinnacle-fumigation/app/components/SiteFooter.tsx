@@ -22,16 +22,17 @@ export default function SiteFooter() {
             <h4 className="font-mono text-paper text-xs mb-4 uppercase tracking-[0.15em]">Services</h4>
             <ul className="flex flex-col gap-2">
               {[
-                "Residential Fumigation",
-                "Commercial Fumigation",
-                "Office Fumigation",
-                "Hotel & Lodge",
-                "Termite Treatment",
-                "Bed Bug Treatment",
+                { label: "Fog Fumigation", href: "/fog-fumigation" },
+                { label: "Residential Fumigation", href: "/#services" },
+                { label: "Commercial Fumigation", href: "/#services" },
+                { label: "Office Fumigation", href: "/#services" },
+                { label: "Hotel & Lodge", href: "/#services" },
+                { label: "Termite Treatment", href: "/#services" },
+                { label: "Bed Bug Treatment", href: "/#services" },
               ].map((s) => (
-                <li key={s}>
-                  <Link href="/#services" className="text-paper/50 hover:text-hazard text-sm transition-colors">
-                    {s}
+                <li key={s.label}>
+                  <Link href={s.href} className="text-paper/50 hover:text-hazard text-sm transition-colors">
+                    {s.label}
                   </Link>
                 </li>
               ))}

@@ -6,6 +6,7 @@ import { useState } from "react";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
+  { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
 ];

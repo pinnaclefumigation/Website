@@ -8,6 +8,7 @@ import { SITE_URL } from "./site-config";
 
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
+  { label: "Fog Fumigation", href: "/fog-fumigation" },
   { label: "Areas We Serve", href: "/areas" },
   { label: "Blog", href: "/blog" },
 ];
@@ -602,6 +603,14 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <div className="mt-10 text-center">
+            <Link
+              href="/fog-fumigation"
+              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wide text-hazard-deep underline underline-offset-4 hover:text-brand-deep transition-colors"
+            >
+              Learn about our fog fumigation (ULV fogging) service →
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -1092,6 +1101,11 @@ export default function Home() {
             <div>
               <h4 className="font-mono text-paper text-xs mb-4 uppercase tracking-[0.15em]">Services</h4>
               <ul className="flex flex-col gap-2">
+                <li>
+                  <Link href="/fog-fumigation" className="text-paper/50 hover:text-hazard text-sm transition-colors">
+                    Fog Fumigation
+                  </Link>
+                </li>
                 {[
                   "Residential Fumigation",
                   "Commercial Fumigation",
