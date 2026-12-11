@@ -35,7 +35,7 @@ function structuredData(service: PestService) {
         serviceType: service.serviceType,
         description: service.metaDescription,
         url,
-        image: `${SITE_URL}${service.heroImage.src}`,
+        image: `${SITE_URL}${service.heroImage?.src ?? "/PinnacleFumigationLogo.jpeg"}`,
         provider: {
           "@type": "LocalBusiness",
           "@id": `${SITE_URL}/#business`,
@@ -96,7 +96,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
       {/* ── HERO ── */}
       <section className="relative bg-brand-deep pt-28 pb-16 overflow-hidden">
         <div className="absolute inset-0 paper-grain opacity-10" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16 grid lg:grid-cols-[1.4fr_1fr] gap-12 items-center">
+        <div className={`relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16 grid gap-12 items-center ${service.heroImage ? "lg:grid-cols-[1.4fr_1fr]" : ""}`}>
           <div>
             <nav aria-label="Breadcrumb" className="font-mono text-[10px] uppercase tracking-[0.15em] text-paper/40 mb-4">
               <Link href="/" className="hover:text-hazard">Home</Link>
@@ -128,7 +128,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
               {[
                 { value: "24/7", label: "Support Available" },
                 { value: "100%", label: "Satisfaction Goal" },
-                { value: "3-Month", label: "Guarantee" },
+                ...(service.showGuarantee === false ? [] : [{ value: "3-Month", label: "Guarantee" }]),
               ].map((stat) => (
                 <div key={stat.label} className="px-4 first:pl-0">
                   <p className="font-mono text-2xl sm:text-3xl font-semibold text-hazard">{stat.value}</p>
@@ -137,16 +137,18 @@ export default function PestServicePage({ service }: { service: PestService }) {
               ))}
             </div>
           </div>
-          <div className="relative hidden lg:block aspect-[4/5] border border-paper/10">
-            <Image
-              src={service.heroImage.src}
-              alt={service.heroImage.alt}
-              fill
-              priority
-              sizes="(max-width: 1024px) 0px, 40vw"
-              className="object-cover"
-            />
-          </div>
+          {service.heroImage && (
+            <div className="relative hidden lg:block aspect-[4/5] border border-paper/10">
+              <Image
+                src={service.heroImage.src}
+                alt={service.heroImage.alt}
+                fill
+                priority
+                sizes="(max-width: 1024px) 0px, 40vw"
+                className="object-cover"
+              />
+            </div>
+          )}
         </div>
       </section>
 
@@ -156,7 +158,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
       <section className="py-20 bg-paper">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{"// Warning Signs"}</p>
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{service.labels?.signs ?? "// Warning Signs"}</p>
             <h2 className="font-display uppercase text-3xl sm:text-4xl font-semibold text-brand-deep tracking-tight mb-4">
               {service.signsHeading}
             </h2>
@@ -179,7 +181,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
       {/* ── WHY PROFESSIONAL ── */}
       <section className="py-20 bg-paper-dim">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{"// Why Call a Professional"}</p>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{service.labels?.why ?? "// Why Call a Professional"}</p>
           <h2 className="font-display uppercase text-3xl sm:text-4xl font-semibold text-brand-deep tracking-tight mb-6">
             {service.whyHeading}
           </h2>
@@ -189,7 +191,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
             ))}
           </div>
           <div className="flex flex-wrap items-center gap-3">
-            <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-ink/40 mr-1">We treat —</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-ink/40 mr-1">{service.labels?.premises ?? "We treat —"}</p>
             {service.premises.map((p) => (
               <span
                 key={p}
@@ -206,7 +208,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
       <section className="py-20 bg-paper">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{"// Field Guide"}</p>
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-hazard-deep mb-3">{service.labels?.types ?? "// Field Guide"}</p>
             <h2 className="font-display uppercase text-3xl sm:text-4xl font-semibold text-brand-deep tracking-tight">
               {service.typesHeading}
             </h2>

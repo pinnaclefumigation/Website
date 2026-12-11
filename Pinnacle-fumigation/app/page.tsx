@@ -167,6 +167,14 @@ const SERVICES = [
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v6m0 0v6m0-6h6m-6 0H6" /><circle cx="12" cy="12" r="10" strokeWidth={1.5} stroke="currentColor" fill="none" /></svg>
     ),
   },
+  {
+    title: "Sanitising & Disinfection",
+    description:
+      "Fogging and surface disinfection for warehouses, offices, buses, taxis, schools and clinics — keeping staff, passengers and customers healthy.",
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+    ),
+  },
 ];
 
 const BENEFITS = [

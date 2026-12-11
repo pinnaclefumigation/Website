@@ -28,7 +28,12 @@ export interface PestService {
   h1: string;
   eyebrow: string;
   intro: string;
-  heroImage: { src: string; alt: string };
+  /** Optional: pages without a photo get a single-column hero. */
+  heroImage?: { src: string; alt: string };
+  /** Optional overrides for the small section labels. */
+  labels?: { signs?: string; why?: string; premises?: string; types?: string };
+  /** Set false for services the 3-month guarantee doesn't apply to. */
+  showGuarantee?: boolean;
   signsHeading: string;
   signsIntro: string;
   signs: PestServiceItem[];
@@ -784,6 +789,221 @@ export const PEST_SERVICES: PestService[] = [
     quoteHeading: "Book Pest Control",
     quoteText:
       "Tell us which pest you're dealing with — termites, fishmoths, ants, fleas, ticks or anything else — and one of our specialists will get back to you with a free, no-obligation quote.",
+  },
+  // ───────────────────────── SANITISING & DISINFECTION ─────────────────────────
+  {
+    slug: "sanitising-and-disinfection",
+    shortName: "Sanitising & Disinfection",
+    metaTitle: "Sanitising & Disinfection Services",
+    metaDescription:
+      "Professional sanitising and disinfection for warehouses, offices, buses, taxis, schools, clinics and homes across Gauteng, KwaZulu-Natal and the Western Cape. Fogging and surface disinfection that reaches every corner. Free quotes, 24/7.",
+    serviceType: "Sanitising and Disinfection",
+    h1: "Sanitising & Disinfection Services",
+    eyebrow: "// Hygiene Specialists",
+    intro:
+      "Germs build up fast wherever people work, travel and gather. We sanitise and disinfect warehouses, offices, buses, taxis, schools, clinics, gyms and homes using fogging and targeted surface treatment — reaching every corner, ceiling and high-touch surface so your staff, passengers and customers stay healthy.",
+    labels: {
+      signs: "// When to Sanitise",
+      why: "// Why Professional Sanitising",
+      premises: "We sanitise —",
+      types: "// Spaces We Cover",
+    },
+    showGuarantee: false,
+    signsHeading: "When You Need Professional Sanitising",
+    signsIntro:
+      "Regular cleaning removes dirt, but it doesn't always kill the germs left behind. Book a professional sanitise when:",
+    signs: [
+      {
+        title: "After an Illness Outbreak",
+        description:
+          "Flu, stomach bugs or other infections spreading through your office, school or household.",
+      },
+      {
+        title: "Before Reopening or Moving In",
+        description:
+          "Before staff return to a closed building, or before you move into a new home, office or warehouse.",
+      },
+      {
+        title: "High-Traffic Spaces",
+        description:
+          "Reception areas, bathrooms, canteens and shared workstations used by many people every day.",
+      },
+      {
+        title: "Passenger Vehicles",
+        description:
+          "Buses, taxis, shuttles and company vehicles where passengers share seats, rails and handles.",
+      },
+      {
+        title: "Food & Health Settings",
+        description:
+          "Kitchens, food storage, clinics and care homes where hygiene standards are critical.",
+      },
+      {
+        title: "After Pest Activity or Flooding",
+        description:
+          "Areas contaminated by rodent droppings, cockroaches, sewage or water damage.",
+      },
+    ],
+    whyHeading: "Why Choose Professional Sanitising",
+    why: [
+      "Wiping down desks and counters with household products misses most of the places germs collect — door handles, light switches, railings, keyboards, air vents and the undersides of furniture. Our fogging equipment turns disinfectant into a fine mist that settles on every exposed surface, including the ones nobody thinks to clean.",
+      "For large spaces like warehouses, factories and halls, fogging treats the whole area quickly and evenly, so there's minimal downtime for your business. For buses and taxis, we can sanitise between shifts so vehicles are back on the road fast.",
+      "Our technicians use professional-grade disinfectants and the right protective equipment, apply them at the correct strength, and tell you exactly when the space is safe to use again.",
+    ],
+    premises: [
+      "Warehouses",
+      "Factories",
+      "Offices",
+      "Buses & Taxis",
+      "Schools & Crèches",
+      "Clinics & Care Homes",
+      "Gyms",
+      "Restaurants",
+      "Churches & Halls",
+      "Hotels & Lodges",
+      "Homes",
+    ],
+    typesHeading: "Spaces We Sanitise",
+    typesIntro:
+      "Every space is different. We adapt the method and products to the size of the area and how it's used.",
+    types: [
+      {
+        name: "Warehouses & Factories",
+        latin: "Large-area fogging",
+        description:
+          "Fogging treats racking, loading bays, floors and ceilings across large spaces quickly, with minimal disruption to operations.",
+      },
+      {
+        name: "Offices",
+        latin: "Fogging & high-touch surfaces",
+        description:
+          "Desks, keyboards, phones, boardrooms, kitchens and bathrooms — done after hours or over weekends so work isn't interrupted.",
+      },
+      {
+        name: "Buses, Taxis & Fleets",
+        latin: "Vehicle sanitising",
+        description:
+          "Seats, rails, handles, windows and floors in buses, minibus taxis, shuttles and company vehicles, sanitised between shifts.",
+      },
+      {
+        name: "Schools & Crèches",
+        latin: "Classrooms & shared areas",
+        description:
+          "Classrooms, toilets, dining halls and play areas sanitised during holidays, weekends or after an outbreak.",
+      },
+      {
+        name: "Clinics & Care Homes",
+        latin: "Health-care settings",
+        description:
+          "Waiting rooms, consulting rooms and resident areas where vulnerable people need extra protection.",
+      },
+      {
+        name: "Gyms & Sports Facilities",
+        latin: "Equipment & change rooms",
+        description:
+          "Equipment, mats, change rooms and showers where sweat and shared surfaces spread germs quickly.",
+      },
+      {
+        name: "Restaurants & Kitchens",
+        latin: "Food-safe areas",
+        description:
+          "Prep areas, storerooms, dining spaces and bathrooms, timed around your trading hours.",
+      },
+      {
+        name: "Homes",
+        latin: "Whole-home sanitising",
+        description:
+          "After illness in the household, before a new baby arrives, or before moving into a new home.",
+      },
+    ],
+    processHeading: "How Our Sanitising Service Works",
+    process: [
+      {
+        title: "Site Assessment",
+        description:
+          "We look at the size and layout of the space, how it's used and any sensitive areas or equipment.",
+      },
+      {
+        title: "Preparation",
+        description:
+          "Food, documents and sensitive electronics are covered or put away, and the area is cleared of people.",
+      },
+      {
+        title: "Disinfection",
+        description:
+          "We fog the whole area and treat high-touch surfaces such as handles, switches, rails and counters directly.",
+      },
+      {
+        title: "Safe Re-Entry",
+        description:
+          "We tell you when the space is safe to use again, and can book regular sanitising visits if you need them.",
+      },
+    ],
+    prepHeading: "How to Prepare for Sanitising",
+    prep: [
+      "Do a normal clean first — disinfectant works best on surfaces that are free of dust and dirt",
+      "Put away or cover food, drinks and dishes",
+      "Cover or switch off sensitive electronics, and put away loose paperwork",
+      "Switch off fans and air-conditioning during the treatment",
+      "Make sure staff, passengers or residents have left the area",
+      "For vehicles, remove personal items and rubbish before we arrive",
+    ],
+    preventionHeading: "Keeping Your Space Hygienic",
+    prevention: [
+      "Wipe down high-touch surfaces like handles, switches and rails every day",
+      "Provide hand sanitiser at entrances, lifts and reception areas",
+      "Keep bathrooms stocked with soap and paper towels",
+      "Open windows and keep air moving where you can",
+      "Ask staff to stay home when they're sick",
+      "Book regular professional sanitising for busy workplaces and vehicles",
+    ],
+    related: [
+      { label: "Fog Fumigation (ULV Fogging)", href: "/fog-fumigation" },
+      { label: "Cockroach Control & Fumigation", href: "/cockroach-control" },
+      { label: "Rodent & Rat Control", href: "/rodent-control" },
+    ],
+    areasHeading: "Sanitising Services Near You",
+    faqHeading: "Sanitising & Disinfection FAQs",
+    faqs: [
+      {
+        question: "What's the difference between cleaning, sanitising and disinfecting?",
+        answer:
+          "Cleaning removes dirt and dust. Sanitising reduces the number of germs on surfaces to a safer level, and disinfecting uses stronger products to kill most germs on the surfaces it reaches. Our service combines fogging with direct treatment of high-touch surfaces.",
+      },
+      {
+        question: "Is sanitising safe for staff, passengers and pets?",
+        answer:
+          "Yes, when the instructions are followed. People and pets stay out of the area during treatment, and we tell you when it's safe to return.",
+      },
+      {
+        question: "How long does it take?",
+        answer:
+          "A taxi or small office can take under an hour, while a large warehouse or school can take several hours. We'll give you a time estimate with your quote.",
+      },
+      {
+        question: "Can you sanitise buses and taxis?",
+        answer:
+          "Yes. We sanitise buses, minibus taxis, shuttles and company vehicles, and can work between shifts or at your depot so vehicles are back in service quickly.",
+      },
+      {
+        question: "Will sanitising damage electronics or documents?",
+        answer:
+          "We ask you to cover or put away sensitive electronics and paperwork before treatment, and our technicians take care around equipment.",
+      },
+      {
+        question: "Can you sanitise after hours?",
+        answer:
+          "Yes. We're available 24/7 and can schedule sanitising at night, on weekends or during holidays to avoid disrupting your business.",
+      },
+      {
+        question: "How much does sanitising cost?",
+        answer:
+          "The price depends on the size of the space or the number of vehicles, and how often you need it. Contact us for a free, no-obligation quote.",
+      },
+    ],
+    quoteHeading: "Book Sanitising & Disinfection",
+    quoteText:
+      "Tell us what you need sanitised — a warehouse, office, school, fleet of vehicles or your home — and one of our specialists will get back to you with a free, no-obligation quote.",
   },
 ];
 
