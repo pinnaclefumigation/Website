@@ -802,6 +802,11 @@ export const PEST_SERVICES: PestService[] = [
     eyebrow: "// Hygiene Specialists",
     intro:
       "Germs build up fast wherever people work, travel and gather. We sanitise and disinfect warehouses, offices, buses, taxis, schools, clinics, gyms and homes using fogging and targeted surface treatment — reaching every corner, ceiling and high-touch surface so your staff, passengers and customers stay healthy.",
+    // Stock photo: Pexels photo 4176412 (Pexels licence, free commercial use, no attribution required)
+    heroImage: {
+      src: "/sanitising-fogging.jpg",
+      alt: "Technician in protective suit fogging a room with disinfectant",
+    },
     labels: {
       signs: "// When to Sanitise",
       why: "// Why Professional Sanitising",
