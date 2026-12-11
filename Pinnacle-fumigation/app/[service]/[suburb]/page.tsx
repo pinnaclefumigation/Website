@@ -7,6 +7,7 @@ import SiteFooter from "../../components/SiteFooter";
 import WhatsAppButton from "../../components/WhatsAppButton";
 import Faq from "../../components/Faq";
 import QuoteForm from "../../components/QuoteForm";
+import TrustBanner from "../../components/TrustBanner";
 import {
   ALL_SUBURBS,
   PROVINCE_NOTES,
@@ -214,14 +215,15 @@ export default async function SuburbPage({
             </a>
           </div>
 
-          <div className="grid grid-cols-3 mt-14 pt-8 border-t border-paper/10 divide-x divide-paper/10 max-w-xl">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-6 mt-14 pt-8 border-t border-paper/10 sm:divide-x divide-paper/10 max-w-2xl">
             {[
               { value: "500+", label: "Properties Treated" },
               { value: "100%", label: "Satisfaction Goal" },
+              { value: "3-Month", label: "Guarantee" },
               { value: "24/7", label: "Support Available" },
             ].map((stat) => (
-              <div key={stat.label} className="px-4 first:pl-0">
-                <p className="font-mono text-2xl sm:text-3xl font-semibold text-hazard">{stat.value}</p>
+              <div key={stat.label} className="sm:px-4 sm:first:pl-0">
+                <p className="font-mono text-2xl xl:text-3xl font-semibold text-hazard">{stat.value}</p>
                 <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-paper/50 mt-1">
                   {stat.label}
                 </p>
@@ -230,6 +232,8 @@ export default async function SuburbPage({
           </div>
         </div>
       </section>
+
+      <TrustBanner />
 
       {/* ── LOCAL PEST PRESSURE ── */}
       <section className="py-20 bg-paper">

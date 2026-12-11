@@ -5,6 +5,7 @@ import SiteFooter from "../components/SiteFooter";
 import WhatsAppButton from "../components/WhatsAppButton";
 import Faq from "../components/Faq";
 import QuoteForm from "../components/QuoteForm";
+import TrustBanner from "../components/TrustBanner";
 import { REVIEWS } from "../content";
 import FeaturedAreas from "../components/FeaturedAreas";
 import { SITE_URL } from "../site-config";
@@ -96,9 +97,9 @@ const PROCESS = [
   },
   {
     step: "04",
-    title: "Re-Entry & Follow-Up",
+    title: "Re-Entry & Guarantee",
     description:
-      "We tell you when it's safe to return and ventilate. If pests persist, we come back at no extra cost.",
+      "We tell you when it's safe to return and ventilate. Your treatment is covered by our 3-month guarantee.",
   },
 ];
 
@@ -143,6 +144,11 @@ const FOG_FAQS = [
     question: "Do I need to clean up after a fogging treatment?",
     answer:
       "Open windows to ventilate, then wipe down kitchen counters and food-preparation surfaces. Avoid mopping skirting boards and cracks for a few days so the treatment keeps working.",
+  },
+  {
+    question: "Do you offer a guarantee?",
+    answer:
+      "Yes. All our services come with a 3-month guarantee. If the pests come back within 3 months of your treatment, contact us and we'll return and re-treat at no extra cost.",
   },
   {
     question: "How much does fog fumigation cost?",
@@ -259,6 +265,8 @@ export default function FogFumigationPage() {
           </div>
         </div>
       </section>
+
+      <TrustBanner />
 
       {/* ── WHAT IS FOGGING ── */}
       <section className="py-20 bg-paper">

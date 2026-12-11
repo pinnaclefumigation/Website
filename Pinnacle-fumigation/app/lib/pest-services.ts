@@ -98,7 +98,7 @@ export const PEST_SERVICES: PestService[] = [
     whyHeading: "Why Shop-Bought Sprays Don't Get Rid of Bed Bugs",
     why: [
       "Bed bugs spend most of their lives hidden in cracks no thicker than a bank card, and their eggs are protected by a shell that many shop-bought sprays can't get through. Spraying only the bugs you can see usually scatters the rest into other rooms, and the eggs hatch a week or two later to start the cycle again.",
-      "Effective treatment means finding every hiding place, using professional-grade products that keep working after application, and following up to catch the young bugs that hatch from surviving eggs. That's exactly what our bed bug treatment is designed to do.",
+      "Effective treatment means finding every hiding place, and using professional-grade products that keep working after application — so the young bugs that hatch from surviving eggs are killed too. That's exactly what our bed bug treatment is designed to do.",
       "Bed bugs are not a sign of a dirty home. They travel in luggage, second-hand furniture, public transport and on visitors' belongings, which is why hotels, lodges, student residences and rental flats are especially at risk.",
     ],
     premises: [
@@ -113,7 +113,7 @@ export const PEST_SERVICES: PestService[] = [
     ],
     typesHeading: "The Bed Bug Life Cycle",
     typesIntro:
-      "Understanding how bed bugs breed explains why one treatment is rarely enough — and why a follow-up visit matters.",
+      "Understanding how bed bugs breed explains why shop-bought sprays rarely work — and why the eggs have to be dealt with too.",
     types: [
       {
         name: "Eggs",
@@ -153,9 +153,9 @@ export const PEST_SERVICES: PestService[] = [
           "Where needed, we treat the wider room — including fogging — to reach bugs hiding in walls, carpets and furniture voids.",
       },
       {
-        title: "Follow-Up Visit",
+        title: "3-Month Guarantee",
         description:
-          "A follow-up treatment is usually done 10–14 days later to catch bugs that hatched from eggs. If they persist, we come back.",
+          "Your treatment is covered by our 3-month guarantee. If bed bugs come back within 3 months, we'll return and re-treat at no extra cost.",
       },
     ],
     prepHeading: "How to Prepare for Bed Bug Treatment",
@@ -191,7 +191,7 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "How long does bed bug treatment take?",
         answer:
-          "The treatment itself usually takes one to three hours, depending on how many rooms are affected. Because eggs can survive the first treatment, a follow-up visit is usually done 10–14 days later to finish the job.",
+          "The treatment itself usually takes one to three hours, depending on how many rooms are affected.",
       },
       {
         question: "Do I need to throw away my mattress?",
@@ -206,12 +206,17 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "Why do I still get bites after the first treatment?",
         answer:
-          "It's normal to notice some activity for a week or two while young bugs hatch from eggs and cross treated surfaces. That's why we do a follow-up treatment. If bites continue after that, let us know and we'll come back.",
+          "It's normal to notice some activity for a week or two while young bugs hatch from eggs and cross treated surfaces. If bites continue, let us know — your treatment is covered by our 3-month guarantee.",
       },
       {
         question: "Do you treat hotels, lodges and B&Bs?",
         answer:
           "Yes. We treat guest rooms quickly and discreetly, and can work around your bookings so rooms are back in use as soon as possible.",
+      },
+      {
+        question: "Do you offer a guarantee?",
+        answer:
+          "Yes. All our services come with a 3-month guarantee. If the pests come back within 3 months of your treatment, contact us and we'll return and re-treat at no extra cost.",
       },
       {
         question: "How much does bed bug treatment cost?",
@@ -326,8 +331,8 @@ export const PEST_SERVICES: PestService[] = [
           "We find the entry points — gaps under doors, around pipes, vents and roof eaves — and advise on sealing them so rodents can't get back in.",
       },
       {
-        title: "Monitoring & Follow-Up",
-        description: "We return to check and top up stations, track activity and re-treat if rodents persist.",
+        title: "3-Month Guarantee",
+        description: "Your treatment is covered by our 3-month guarantee. If rodents come back within 3 months, we'll return and re-treat at no extra cost.",
       },
     ],
     prepHeading: "How to Prepare for Rodent Control",
@@ -382,7 +387,12 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "Will the rats come back after treatment?",
         answer:
-          "Not if the entry points are closed and food sources are removed. We'll show you where rodents are getting in and what to seal, and we come back if activity continues.",
+          "Not if the entry points are closed and food sources are removed. We'll show you where rodents are getting in and what to seal, and your treatment is covered by our 3-month guarantee.",
+      },
+      {
+        question: "Do you offer a guarantee?",
+        answer:
+          "Yes. All our services come with a 3-month guarantee. If the pests come back within 3 months of your treatment, contact us and we'll return and re-treat at no extra cost.",
       },
       {
         question: "How much does rodent control cost?",
@@ -440,7 +450,7 @@ export const PEST_SERVICES: PestService[] = [
     why: [
       "German cockroaches breed faster than almost any other household pest. A single egg case holds around 30–40 eggs, so a few roaches can become thousands within months. Spraying the ones you see kills a fraction of the population, while the rest — and their eggs — survive in cracks you can't reach.",
       "Cockroaches carry bacteria such as salmonella and E. coli onto food and surfaces, and their droppings and shed skins can trigger asthma and allergies, especially in children.",
-      "In flats and complexes, roaches travel between units through plumbing and electrical ducts, so treating one unit on its own often isn't enough. We'll tell you when it's worth treating neighbouring units or common areas too.",
+      "Professional treatment combines gel baits that roaches carry back to the nest with residual products that keep working in the cracks and voids they hide in — reaching the whole colony, not just the roaches you see.",
     ],
     premises: [
       "Homes & Flats",
@@ -499,8 +509,8 @@ export const PEST_SERVICES: PestService[] = [
           "Residual products are applied to runways and voids, and fogging is used for heavy infestations to reach ceilings and hidden spaces.",
       },
       {
-        title: "Follow-Up",
-        description: "We check results and re-treat if needed to catch roaches hatching from egg cases.",
+        title: "3-Month Guarantee",
+        description: "Your treatment is covered by our 3-month guarantee. If cockroaches come back within 3 months, we'll return and re-treat at no extra cost.",
       },
     ],
     prepHeading: "How to Prepare for Cockroach Treatment",
@@ -532,7 +542,7 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "Why do I see more cockroaches after treatment?",
         answer:
-          "It's normal to see more roaches for a few days as the treatment drives them out of hiding. Activity should drop sharply within about two weeks. If it doesn't, let us know and we'll come back.",
+          "It's normal to see more roaches for a few days as the treatment drives them out of hiding. Activity should drop sharply within about two weeks. If it doesn't, let us know — your treatment is covered by our 3-month guarantee.",
       },
       {
         question: "Is cockroach treatment safe for children and pets?",
@@ -555,9 +565,9 @@ export const PEST_SERVICES: PestService[] = [
           "Yes. We can schedule treatments after hours or on quiet days so there's minimal disruption to your business.",
       },
       {
-        question: "Why do cockroaches keep coming back to my flat?",
+        question: "Do you offer a guarantee?",
         answer:
-          "In flats and complexes, roaches move between units through shared plumbing and electrical ducts. If neighbouring units aren't treated, they can reinfest yours. We can treat several units or common areas at once.",
+          "Yes. All our services come with a 3-month guarantee. If the pests come back within 3 months of your treatment, contact us and we'll return and re-treat at no extra cost.",
       },
       {
         question: "How much does cockroach control cost?",
@@ -699,8 +709,8 @@ export const PEST_SERVICES: PestService[] = [
         description: "Certified technicians apply registered products safely, focusing on nests and hiding places.",
       },
       {
-        title: "Follow-Up",
-        description: "We check the results and come back if the pest persists.",
+        title: "3-Month Guarantee",
+        description: "Your treatment is covered by our 3-month guarantee. If the pest comes back within 3 months, we'll return and re-treat at no extra cost.",
       },
     ],
     prepHeading: "How to Prepare for Treatment",
@@ -759,6 +769,11 @@ export const PEST_SERVICES: PestService[] = [
         question: "Can you treat several pests in one visit?",
         answer:
           "Often, yes. Tell us everything you've noticed when you book, and we'll plan a treatment that covers all of it.",
+      },
+      {
+        question: "Do you offer a guarantee?",
+        answer:
+          "Yes. All our services come with a 3-month guarantee. If the pests come back within 3 months of your treatment, contact us and we'll return and re-treat at no extra cost.",
       },
       {
         question: "How much does pest control cost?",

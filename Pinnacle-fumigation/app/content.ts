@@ -12,7 +12,7 @@ export const FAQS = [
   {
     question: "What is included in fumigation services?",
     answer:
-      "Our fumigation services include a pre-treatment inspection, targeted treatment of all affected areas (inside rooms, ceilings, garages, crawl spaces), and a follow-up assessment to ensure effectiveness.",
+      "Our fumigation services include a pre-treatment inspection, targeted treatment of all affected areas (inside rooms, ceilings, garages, crawl spaces), and a 3-month guarantee on every service.",
   },
   {
     question: "What happens after I book a fumigation service?",
@@ -27,7 +27,7 @@ export const FAQS = [
   {
     question: "How do you ensure service quality?",
     answer:
-      "We actively collect customer reviews after every service and hold our professionals accountable to strict quality standards. If you are not satisfied, we offer a callback at no additional cost.",
+      "We actively collect customer reviews after every service and hold our professionals accountable to strict quality standards. If you are not satisfied, we offer a callback at no additional cost, and every service comes with a 3-month guarantee.",
   },
 ];
 

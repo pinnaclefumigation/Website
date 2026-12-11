@@ -5,6 +5,7 @@ import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import WhatsAppButton from "../components/WhatsAppButton";
 import QuoteForm from "../components/QuoteForm";
+import TrustBanner from "../components/TrustBanner";
 import SocialIcon from "../components/SocialIcon";
 import { PROVINCES } from "../lib/areas";
 import { SITE_URL, SOCIAL_LINKS } from "../site-config";
@@ -120,10 +121,13 @@ export default function ContactPage() {
           <p className="text-lg text-paper/70 leading-relaxed max-w-2xl">
             Got a pest problem? Call, WhatsApp or email us — or fill in the
             form below for a free, no-obligation quote. We&apos;re available
-            24/7 across Gauteng, KwaZulu-Natal and the Western Cape.
+            24/7 across Gauteng, KwaZulu-Natal and the Western Cape, and
+            every service comes with a 3-month guarantee.
           </p>
         </div>
       </section>
+
+      <TrustBanner />
 
       {/* ── CONTACT METHODS ── */}
       <section className="py-16 bg-paper">

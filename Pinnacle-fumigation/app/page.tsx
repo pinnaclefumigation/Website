@@ -6,6 +6,7 @@ import { useState, type FormEvent } from "react";
 import { FAQS, REVIEWS, SERVICE_AREAS } from "./content";
 import { SITE_URL, SOCIAL_LINKS } from "./site-config";
 import SocialIcon from "./components/SocialIcon";
+import TrustBanner from "./components/TrustBanner";
 import { SERVICE_PAGE_LINKS } from "./lib/pest-services";
 
 const NAV_LINKS = [
@@ -484,14 +485,15 @@ export default function Home() {
                 </a>
               </div>
 
-              <div className="grid grid-cols-3 mt-14 pt-8 border-t border-paper/10 divide-x divide-paper/10">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-6 mt-14 pt-8 border-t border-paper/10 sm:divide-x divide-paper/10">
                 {[
                   { value: "500+", label: "Properties Treated" },
                   { value: "100%", label: "Satisfaction Goal" },
+                  { value: "3-Month", label: "Guarantee" },
                   { value: "24/7", label: "Support Available" },
                 ].map((stat) => (
-                  <div key={stat.label} className="px-4 first:pl-0">
-                    <p className="font-mono text-2xl sm:text-3xl font-semibold text-hazard">{stat.value}</p>
+                  <div key={stat.label} className="sm:px-4 sm:first:pl-0">
+                    <p className="font-mono text-2xl xl:text-3xl font-semibold text-hazard">{stat.value}</p>
                     <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-paper/50 mt-1">
                       {stat.label}
                     </p>
@@ -554,6 +556,8 @@ export default function Home() {
       </section>
 
       <div className="hazard-stripes h-2 w-full" role="presentation" />
+
+      <TrustBanner />
 
       {/* ── HOW IT WORKS ── */}
       <section className="py-20 bg-paper">
@@ -793,6 +797,7 @@ export default function Home() {
                 selection of fumigation procedures and methods. If for any
                 reason you are not satisfied with the results, we offer the
                 flexibility to schedule a callback at no additional cost to you.
+                Every service also comes with a 3-month guarantee.
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {[
@@ -829,6 +834,11 @@ export default function Home() {
                   icon: (<svg className="w-5 h-5 text-brand-deep" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>),
                   title: "100% Satisfaction Guarantee",
                   desc: "Not happy? We'll come back. Free callback service for any treatment that doesn't fully meet your expectations.",
+                },
+                {
+                  icon: (<svg className="w-5 h-5 text-brand-deep" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>),
+                  title: "3-Month Guarantee",
+                  desc: "Every service we offer is guaranteed for 3 months. If the pests come back in that time, we return and re-treat at no extra cost.",
                 },
               ].map((card) => (
                 <div key={card.title} className="flex gap-5 bg-paper/5 border border-paper/10 p-6 hover:bg-paper/10 transition-colors">

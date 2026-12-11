@@ -6,6 +6,7 @@ import SiteFooter from "./SiteFooter";
 import WhatsAppButton from "./WhatsAppButton";
 import Faq from "./Faq";
 import QuoteForm from "./QuoteForm";
+import TrustBanner from "./TrustBanner";
 import FeaturedAreas from "./FeaturedAreas";
 import { REVIEWS } from "../content";
 import { SITE_URL, SOCIAL_LINKS } from "../site-config";
@@ -127,7 +128,7 @@ export default function PestServicePage({ service }: { service: PestService }) {
               {[
                 { value: "24/7", label: "Support Available" },
                 { value: "100%", label: "Satisfaction Goal" },
-                { value: "3", label: "Provinces Served" },
+                { value: "3-Month", label: "Guarantee" },
               ].map((stat) => (
                 <div key={stat.label} className="px-4 first:pl-0">
                   <p className="font-mono text-2xl sm:text-3xl font-semibold text-hazard">{stat.value}</p>
@@ -148,6 +149,8 @@ export default function PestServicePage({ service }: { service: PestService }) {
           </div>
         </div>
       </section>
+
+      <TrustBanner />
 
       {/* ── SIGNS ── */}
       <section className="py-20 bg-paper">
